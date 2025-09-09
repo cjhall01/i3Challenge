@@ -1,0 +1,332 @@
+[
+  {
+    "id": 1,
+    "question": "What capabilities do i3Works offer?",
+    "options": [
+      "P3M",
+      "DevOps",
+      "Service Management",
+      "All of the above"
+    ],
+    "answer_index": 3
+  },
+  {
+    "id": 2,
+    "question": "Which market area is NOT covered by i3Works?",
+    "options": [
+      "Space",
+      "Defence",
+      "Central Government",
+      "Intelligence"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": 3,
+    "question": "How long has i3Works been operating?",
+    "options": [
+      "1 year",
+      "5 years",
+      "10 years",
+      "15 years"
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": 4,
+    "question": "How many staff operate under i3Works?",
+    "options": [
+      "50",
+      "100",
+      "180",
+      "250"
+    ],
+    "answer_index": 3
+  },
+  {
+    "id": 5,
+    "question": "Which of the following IS a sister company of i3Works?",
+    "options": [
+      "i3Secure",
+      "i3Insecure",
+      "i3NotZero",
+      "i3Unsecure"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": 6,
+    "question": "Which capability is offered by i3NetZero?",
+    "options": [
+      "EV for hire",
+      "Carbon Accounting",
+      "Guitar lessons",
+      "Crypto mining"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is NOT offered by i3NetZero?",
+    "options": [
+      "Net Zero Strategy & Roadmapping",
+      "EV for hire",
+      "Carbon Accounting",
+      "Decarbonisation planning"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": 8,
+    "question": "Which of these is a real area where i3Works operate in Defence?",
+    "options": [
+      "Defence Analogue",
+      "Defence Works",
+      "Defence Digital",
+      "Defence Fiction"
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": 9,
+    "question": "Which of these is a real area where i3Works operate in Defence?",
+    "options": [
+      "Defence Equipment & Support",
+      "Defence Typography",
+      "Defence Widgets",
+      "Defence Fun"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": 10,
+    "question": "Which security principle is most critical when handling classified defence data?",
+    "options": [
+      "Availability",
+      "Confidentiality",
+      "Non-repudiation",
+      "Redundancy"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": 11,
+    "question": "What does an “air-gapped” system refer to?",
+    "options": [
+      "A system that uses satellite internet",
+      "A system isolated from unsecured networks",
+      "A system protected with biometric access",
+      "A cloud-based system with enhanced encryption"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": 12,
+    "question": "Which framework is commonly used for cybersecurity risk management in defence?",
+    "options": [
+      "ISO 27001",
+      "COBIT",
+      "NIST 800-53",
+      "OWASP"
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": 13,
+    "question": "Which best describes a “Zero Trust” architecture?",
+    "options": [
+      "Trust all internal traffic by default",
+      "Only authenticate users on login",
+      "Never trust, always verify",
+      "Trust devices, not users"
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": 14,
+    "question": "In the UK, which regulation mandates protection of MOD-related information systems?",
+    "options": [
+      "GDPR",
+      "NIS Regulations",
+      "DEFSTAN 05-138",
+      "PCI-DSS"
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": 15,
+    "question": "What is the main function of a Security Information and Event Management (SIEM) system?",
+    "options": [
+      "Prevent network intrusions",
+      "Encrypt sensitive data",
+      "Monitor and analyse security events",
+      "Control user access rights"
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": 16,
+    "question": "What does the principle of \"least privilege\" mean?",
+    "options": [
+      "Give users maximum access by default",
+      "Restrict user access to only what's necessary",
+      "Grant administrative rights to all staff",
+      "Rotate user roles frequently"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": 17,
+    "question": "Which attack is most often used for initial access in APTs?",
+    "options": [
+      "DDoS",
+      "Phishing",
+      "SQL Injection",
+      "Brute-force"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": 18,
+    "question": "Which role is primarily responsible for threat modelling in defence cyber consultancy?",
+    "options": [
+      "Compliance Analyst",
+      "Project Manager",
+      "Security Architect",
+      "Network Engineer"
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": 19,
+    "question": "When handling MOD protectively marked information in an uncontrolled environment, minimum action is to:",
+    "options": [
+      "Save to a personal USB with password protection",
+      "Use MODNET with two-factor authentication and follow OFFICIAL-SENSITIVE guidance",
+      "Email it to your personal inbox",
+      "Upload to a third-party cloud with end-to-end encryption"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": 20,
+    "question": "What is the primary purpose of JSP 453 in the MOD security framework?",
+    "options": [
+      "Outlines recruitment policies for civil service roles",
+      "Governs the use of air-gapped systems only",
+      "Sets rules for IA & Network Defence, including system connectivity",
+      "Details public relations guidance"
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": 21,
+    "question": "What does the Authority to Operate (AtO) ensure in MOD environments?",
+    "options": [
+      "That the project meets time and cost targets",
+      "That a system meets security requirements and risk is managed before go-live",
+      "That developers can deploy on any MOD network without oversight",
+      "That cloud services automatically receive long-term accreditation"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": 22,
+    "question": "When onboarding a supplier handling MOD data, what minimum assurance should be sought?",
+    "options": [
+      "Confirmation they use Microsoft 365",
+      "Verbal agreement to follow best practices",
+      "Evidence of Cyber Essentials (or Plus) and suitable assurance docs (e.g., RMADS)",
+      "Logo on an approved government supplier website"
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": 23,
+    "question": "Under MOD supply chain expectations, who retains accountability for security risks introduced by vendors?",
+    "options": [
+      "The vendor's IT department",
+      "MOD procurement team",
+      "The prime contractor or system owner",
+      "The NCSC directly"
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": 24,
+    "question": "Which best supports continuous supply chain assurance during a programme’s life?",
+    "options": [
+      "One-time audit at contract signature",
+      "Monthly security training for in-house staff",
+      "Ongoing monitoring, supplier reviews, and clauses requiring incident reporting",
+      "Reviewing ISO certificates at the end of delivery"
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": 25,
+    "question": "How long has i3Secure been operating as a cybersecurity consultancy?",
+    "options": [
+      "Since 2005",
+      "Since 2010",
+      "Since 2015",
+      "Since 2020"
+    ],
+    "answer_index": 3
+  },
+  {
+    "id": 26,
+    "question": "Which best describes the core mission of i3Secure?",
+    "options": [
+      "Deliver innovative marketing solutions for tech firms",
+      "Provide trusted cybersecurity, data privacy, and digital assurance to high-impact sectors",
+      "Be the largest commercial IT support provider in the UK",
+      "Automate all manual processes through AI"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": 27,
+    "question": "Which capability does i3Secure NOT typically offer?",
+    "options": [
+      "Cybersecurity risk assessment",
+      "Digital transformation secure programme delivery",
+      "Data protection and GDPR consultancy",
+      "Web-based retail product development"
+    ],
+    "answer_index": 3
+  },
+  {
+    "id": 28,
+    "question": "Which sectors does i3Secure predominantly work with?",
+    "options": [
+      "Hospitality, tourism, and education",
+      "Defence, public sector, critical national infrastructure",
+      "Fashion, retail, and lifestyle",
+      "Agriculture, transport, and logistics"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": 29,
+    "question": "Which of the following best reflects i3Secure’s values?",
+    "options": [
+      "Disruption, scale, and automation",
+      "Profitability, visibility, and delivery speed",
+      "Trust, integrity, and technical assurance",
+      "Growth, marketing, and user engagement"
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": 30,
+    "question": "What is a key differentiator of i3Secure’s consultancy approach?",
+    "options": [
+      "Providing templated reports across all industries",
+      "Combining cyber assurance with digital delivery and programme management under one roof",
+      "Exclusively offering penetration testing services",
+      "Partnering only with private sector startups"
+    ],
+    "answer_index": 1
+  }
+]

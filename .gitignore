@@ -1,0 +1,21 @@
+# Python / PyCharm
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.spec
+.idea/
+.vscode/
+
+# Virtual env
+.venv/
+
+# Build artifacts
+build/
+dist/
+
+# App data
+*.log
+
+# Leaderboard should not be versioned (runtime data)
+leaderboard.csv
